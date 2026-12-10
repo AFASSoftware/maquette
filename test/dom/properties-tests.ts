@@ -287,11 +287,11 @@ describe("dom", () => {
       expect(inputElement.value).toBe(model);
 
       inputElement.value = "4";
-      inputElement.oninput({ target: inputElement } as any as Event);
+      inputElement.oninput({ target: inputElement } as any as InputEvent);
       projection.update(renderFunction());
 
       inputElement.value = "4,";
-      inputElement.oninput({ target: inputElement } as any as Event);
+      inputElement.oninput({ target: inputElement } as any as InputEvent);
       projection.update(renderFunction());
 
       expect(inputElement.value).toBe("4.");

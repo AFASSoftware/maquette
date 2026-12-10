@@ -350,12 +350,7 @@ export type EventHandlerInterceptor = (
 ) => undefined | EventHandler;
 
 export type PerformanceLoggerEvent =
-  | "domEvent"
-  | "domEventProcessed"
-  | "renderStart"
-  | "rendered"
-  | "patched"
-  | "renderDone";
+  "domEvent" | "domEventProcessed" | "renderStart" | "rendered" | "patched" | "renderDone";
 export type ProjectorPerformanceLogger = (
   eventType: PerformanceLoggerEvent,
   trigger: Event | undefined

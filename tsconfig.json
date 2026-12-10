@@ -5,8 +5,9 @@
       "es2015",
       "es6"
     ],
-    "module": "commonjs",
-    "target": "es5",
+    "module": "esnext",
+    "target": "es2017",
+    "types": ["node"],
     "declaration": false,
     "strict": true,
     "preserveConstEnums": true,

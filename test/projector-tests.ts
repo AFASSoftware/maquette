@@ -171,7 +171,7 @@ describe("Projector", () => {
     let button = parentElement.appendChild.mock.calls[
       parentElement.appendChild.mock.calls.length - 1
     ][0] as HTMLElement;
-    let evt = { currentTarget: button, type: "click" } as unknown as MouseEvent;
+    let evt = { currentTarget: button, type: "click" } as unknown as PointerEvent;
 
     expect(requestAnimationFrame).not.toHaveBeenCalled();
 
@@ -267,7 +267,7 @@ describe("Projector", () => {
       let evt = {
         currentTarget: button,
         type: "click",
-      } as unknown as MouseEvent;
+      } as unknown as PointerEvent;
 
       expect(eventHandler).not.toHaveBeenCalled();
       button.onclick.apply(button, [evt]);

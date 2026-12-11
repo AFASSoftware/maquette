@@ -16,9 +16,7 @@ describe("h", () => {
     let vnode = h("div", [
       "text",
       null,
-      [
-        /* empty nested array */
-      ] as string[],
+      [/* empty nested array */] as string[],
       [null],
       ["nested text"],
       [h("span")],

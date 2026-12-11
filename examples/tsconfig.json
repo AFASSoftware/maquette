@@ -12,7 +12,7 @@
     "sourceMap": true,
     "outDir": "../build/js",
     "rootDir": "..",
-    "target": "es5",
+    "target": "es2017",
     "noEmitOnError": true,
     "strictNullChecks": true,
     "noImplicitThis": true
